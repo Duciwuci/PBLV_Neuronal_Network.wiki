@@ -2,7 +2,7 @@
 
 ## Einleitung
 
-Im Zuge der PBLV soll ein kleines Neuronales Netz aufgebaut werden um einen Einblick in die Welt
+Im Zuge der PBLV soll ein kleines Neuronales Netz erstellt werden um einen Einblick in die Welt
 des Machine Learnings zu bekommen 
 
 ## Aufgabenstellung
