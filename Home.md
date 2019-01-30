@@ -19,4 +19,8 @@ In einem vordefinierten "Feld" gibt es eine Anzahl an Sensoren. Das Neuronale Ne
 - Keras (High-Level Api von TensorFlow https://www.tensorflow.org/guide/keras)
 - Jupyter (Zur Visualisierung)
 
+## Zu analysierende Szenarien:
+
+* *2-dimensionaler Raum:*
+  * Netzarchitektur
 
