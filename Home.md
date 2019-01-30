@@ -17,7 +17,7 @@ In einem vordefinierten "Feld" gibt es eine Anzahl an Sensoren. Das Neuronale Ne
 - Python 3.x
 - TensorFlow (https://www.tensorflow.org/)
 - Keras (High-Level Api von TensorFlow https://www.tensorflow.org/guide/keras)
-- Jupyter (Zur Visualisierung)
+- Jupyter-Notebook (Zur Visualisierung)
 
 ## Zu analysierende Szenarien:
 
