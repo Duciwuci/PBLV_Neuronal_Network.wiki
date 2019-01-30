@@ -3,9 +3,21 @@ Im folgenden wird das erstellte neuronale Netz auf verschiedene Szenarien unters
 Ein erstes Beispiel liefert folgendes Ergebnis:  
 Alle weiteren Analysen sind Abwandlungen dieses Beispiels. Es wird immer im Koordinatensystem (0, 0) bis (1, 1) analysiert.
 
+**Netzattribute**
+
+| Name | Wert |  
+| --------- | ------ |  
+| Optimierer | Adam |
+| Kostenfunktion | mean squared error |
+| Architektur | Feedworward |
+| Hidden Layer | 2 |
+| Neuronen pro hidden Layer | 64 |
+| Aktivierungsfunktionen für jeden hidden Layer | relU |
+| Aktivierungsfunktion für Output | sigmoid | 
+
 **Parameter**  
 
-| Variable | Wert |  
+| Name | Wert |  
 | --------- | ------ |  
 | Anzahl Dimensionen | 2 |  
 | Anzahl Sensoren    | 4 |
