@@ -14,6 +14,7 @@ Alle weiteren Analysen sind Abwandlungen dieses Beispiels. Es wird immer im Koor
 | Testdaten | 100 |
 
 **Ergebnis**
+Loss: loss: 0.0010932756057
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Analyse_Testdata_xy.JPG)
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Analyse_Testdata_scatter.JPG)
 
