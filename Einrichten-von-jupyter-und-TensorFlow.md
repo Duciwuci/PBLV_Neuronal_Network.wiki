@@ -11,4 +11,9 @@ cmd Befehl: `python -m pip install jupyter`
 
 Der Pfad zur notebook-jupyter.exe muss dann für das Cmdlet wieder in die Entwicklungsvariablen eingetragen werden.
 
+Zusätzlich werden noch folgende Pakete benötigt:
+
+- `tensorflow`
+- `numpy`
+
 
