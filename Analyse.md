@@ -9,8 +9,8 @@ Alle weiteren Analysen sind Abwandlungen dieses Beispiels.
 | Anzahl Dimensionen | 2 |  
 
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Variable   | Wert   |
+|---|---|
+|  Anzahl Dimensionen | 2  | 
+|   |   | 
+|   |   |
