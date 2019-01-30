@@ -38,3 +38,7 @@ Zur Verdeutlichung der Abweichungen der Werte an den Extremen, können diese auc
 
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Screen%20Shot%202019-01-30%20at%2014.48.34.png)
 
+Die Äquivalenz der Trainings- und Testdaten:
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Screen%20Shot%202019-01-30%20at%2014.49.10.png)
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Screen%20Shot%202019-01-30%20at%2014.49.17.png)
+
