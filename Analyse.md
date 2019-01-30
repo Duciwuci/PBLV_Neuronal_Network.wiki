@@ -4,5 +4,5 @@ Ein erstes Beispiel liefert folgendes Ergebnis:
 Alle weiteren Analysen sind Abwandlungen dieses Beispiels.  
 
 **Parameter**  
-|Variable | Wert |
+||Variable || Wert ||
 | Anzahl Dimensionen | 2 |
