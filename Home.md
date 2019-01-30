@@ -26,7 +26,7 @@ In einem vordefinierten "Feld" gibt es eine Anzahl an Sensoren. Das Neuronale Ne
   * Aktivierungsfunktion
   * Loss-Funktion
   * Einfluss der Anzahl der Testdaten
-* *n-dimensionaler Raum
+* *n-dimensionaler Raum*
   * Anzahl Dimensionen
   * Anzahl Sensoren
   * Einfluss der Anzahl der Testdaten
