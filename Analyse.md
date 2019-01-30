@@ -1,7 +1,10 @@
 # Analyse
 Im folgenden wird das erstellte neuronale Netz auf verschiedene Szenarien untersucht, um das Verständnis und den Einfluss verschiedener Parameter zu verstehen.  
 Ein erstes Beispiel liefert folgendes Ergebnis:  
-Alle weiteren Analysen sind Abwandlungen dieses Beispiels. Es wird immer im Koordinatensystem (0, 0) bis (1, 1) analysiert. Desweiteren bleiben die Netzattribute, sofern nicht anders genannt, identisch.
+* Es wird immer im Koordinatensystem (0, 0) bis (1, 1) analysiert.
+* Die Sensoren und Datenpunkte werden zufällig innerhalb des Koordinatensystems generiert
+* Alle Netzattribute, sofern nicht anders genannt, bleiben identisch.
+* Alle weiteren Analysen sind Abwandlungen dieses Beispiels. 
 
 **Netzattribute**
 
