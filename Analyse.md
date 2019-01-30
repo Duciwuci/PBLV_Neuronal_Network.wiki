@@ -13,3 +13,7 @@ Alle weiteren Analysen sind Abwandlungen dieses Beispiels. Es wird immer im Koor
 | Epochen | 5 |
 | Testdaten | 100 |
 
+**Ergebnis**
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Analyse_Testdata_xy.JPG)
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Analyse_Testdata_scatter.JPG)
+
