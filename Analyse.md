@@ -1,17 +1,15 @@
 # Analyse
 Im folgenden wird das erstellte neuronale Netz auf verschiedene Szenarien untersucht, um das Verständnis und den Einfluss verschiedener Parameter zu verstehen.  
 Ein erstes Beispiel liefert folgendes Ergebnis:  
-Alle weiteren Analysen sind Abwandlungen dieses Beispiels.  
+Alle weiteren Analysen sind Abwandlungen dieses Beispiels. Es wird immer im Koordinatensystem (0, 0) bis (1, 1) analysiert.
 
 **Parameter**  
 
 | Variable | Wert |  
 | --------- | ------ |  
 | Anzahl Dimensionen | 2 |  
+| Anzahl Sensoren    | 4 |
+| Trainingsdaten | 10000 |
+| Epochen | 5 |
+| Testdaten | 100 |
 
-
-| Variable   | Wert   |
-|---|---|
-|  Anzahl Dimensionen | 2  | 
-|   |   | 
-|   |   |
