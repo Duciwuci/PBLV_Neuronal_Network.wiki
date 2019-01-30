@@ -34,5 +34,7 @@ Loss: 0.0010932756057
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Analyse_Testdata_xy.JPG)
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Analyse_Testdata_scatter.JPG)
 
+Zur Verdeutlichung der Abweichungen der Werte an den Extremen, können diese auch mit "Mengen" abgebildet werden.
+
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Screen%20Shot%202019-01-30%20at%2014.48.34.png)
 
