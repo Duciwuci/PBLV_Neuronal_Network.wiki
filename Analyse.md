@@ -7,3 +7,10 @@ Alle weiteren Analysen sind Abwandlungen dieses Beispiels.
 | Variable | Wert |  
 | --------- | ------ |  
 | Anzahl Dimensionen | 2 |  
+
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
