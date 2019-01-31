@@ -30,4 +30,5 @@ Es ist zu beobachten, dass der Lerneffekt bei linearem Anstieg an Sensoren im Be
 Bei quadratischem Anstieg an Sensoren lässt sich der Abstandswert schon so genau erlernen, dass alle weiteren Epochen keinen deutlichen Mehrwehrt erbringen.
 
 **Fazit:**  
-*Je mehr Sensoren verfügbar sind, desto weniger Epochen werden benötigt um eine bestimmte Genauigkeit zu erzielen*
+*Je mehr Sensoren verfügbar sind, desto weniger Epochen werden benötigt um eine bestimmte Genauigkeit zu erzielen.  
+Jedoch sollte die Anzahl der Sensoren mindestens in etwa der der Dimensionen entsprechen, da die Lerngenauigkeit sonst  stark darunter leidet*
