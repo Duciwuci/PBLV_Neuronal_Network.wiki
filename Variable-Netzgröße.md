@@ -25,3 +25,12 @@ Diese Auswertung ist auf den ersten Blick besser, allerdings erkennt man auch hi
 Am Beispiel von y sind die predictions am Test durch den schwierigen Lernprozess schlecht bis falsch.
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/1-32/Screen%20Shot%202019-01-31%20at%2009.48.02.png)
 allerdings predicted er hier beide Variablen und nicht wie vorherigen Beispiel nur eines der beiden.
+
+### 2 Layer & 32 Neurons
+Da die Größe von 32 nur leichte Verbesserungen auf einem Layer vorweist, wird im Folgendem die Layerzahl erhöht.
+Loss Funktion:
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-32/Screen%20Shot%202019-01-31%20at%2010.01.32.png)
+Hier erkennt man einen besseren Lernprozess des Neuronalen Netzes.
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-32/Screen%20Shot%202019-01-31%20at%2010.02.01.png)
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-32/Screen%20Shot%202019-01-31%20at%2010.01.57.png)
+Die Predictions sind nicht mehr so verstreut, allerdings sind sie auch nicht deutlich besser.
