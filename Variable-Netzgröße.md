@@ -34,3 +34,5 @@ Hier erkennt man einen besseren Lernprozess des Neuronalen Netzes.
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-32/Screen%20Shot%202019-01-31%20at%2010.02.01.png)
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-32/Screen%20Shot%202019-01-31%20at%2010.01.57.png)
 Die Predictions sind nicht mehr so verstreut, allerdings sind sie auch nicht deutlich besser.
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-32/Screen%20Shot%202019-01-31%20at%2010.02.06.png)
+Auch die Punkteverteilung im insgesamten mangelt es an der Prediction der Punkte an den Rändern.
