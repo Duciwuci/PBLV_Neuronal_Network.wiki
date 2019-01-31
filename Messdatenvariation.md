@@ -3,8 +3,8 @@
 In dieser Analyse wird das Verhältnis der Anzahl von Sensoren auf die Anzahl an Dimensionen untersucht. Als Vergleichsmaß wird die Kostenfunktion im Lauf des Trainings verwendet.
 
 Ein erste Analyse ergibt folgendes Ergebnis:
-
-**Parameter**  
+**Fixe Anzahl an Sensoren**   
+*Parameter:*  
 
 | Name | Wert |  
 | --------- | ------ |  
@@ -16,7 +16,8 @@ Ein erste Analyse ergibt folgendes Ergebnis:
 ![image](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensors5_dimVariable.JPG)  
 Es ist zu beobachten, dass die erste Epoche den größen Lerneffekt hat. Danach ist nur eine sehr geringe Verbesserung in der Schätzgenauigkeit zu erkennen. Die erhöhte Ungenauigkeit am Anfang, welche proportional zur Anzahl an Dimensionen größer ist, lässt sich dadurch erklären, dass es pro Dimension mehr mögliche Schnittpunkte gibt und dadurch die Lerngenauigkeit verschlechtert wird.  
 Der größte Unterschied allerdings ist, dass  sich die Ungenauigkeit bei fester Sensorzahl und steigender Dimension um einen nahezu gleichmäßigen Offset erhöht.  
-  
+
+**Proportionaler Anstieg an Sensoren**  
 Wird die Anzahl der Sensoren jeweils auf die gleiche Anzahl an Dimensionen erhöht, so lässt sich folgendes Ergebnis beobachten:  
 ![image](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensorsVariable_dimVariable.JPG) 
 
@@ -28,6 +29,11 @@ Bei quadratischem Anstieg an Sensoren:
   
 Es ist zu beobachten, dass der Lerneffekt bei linearem Anstieg an Sensoren im Bezug auf die Epochenzahl deutlich effektiver ist als bei einer fixen Sensorzahl. Desweiteren wird die Lerngenauigkeit verbessert.  
 Bei quadratischem Anstieg an Sensoren lässt sich der Abstandswert schon so genau erlernen, dass alle weiteren Epochen keinen deutlichen Mehrwehrt erbringen.
+
+**Erhöhung der Epochen**  
+Das folgende Beispiel zeigt bei linearem Anstieg an Sensoren den Effekt der Erhöhung der Epochenzahl.  
+![image)(https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensorsVariable_dimVariable_epochsDouble.JPG)  
+Es ist zu sehen, dass kein deutlich verbesserter Effekt erzielt wird. lediglich bei einer hohen Anzahl an Dimensionen erhöht sich vermehrt die Genauigkeit.
 
 **Fazit:**  
 *Je mehr Sensoren verfügbar sind, desto weniger Epochen werden benötigt um eine bestimmte Genauigkeit zu erzielen.  
