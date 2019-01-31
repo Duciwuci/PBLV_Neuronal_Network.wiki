@@ -65,4 +65,6 @@ Zum kurzen Anschneiden ein Vergleich der Lossfunktionen zwischen den vorherigen 
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/3-500.png)
 
 ### Fazit
-... hier sollte vielleicht was rein.
+Wir erwarten hier einen output der Dimensionsgröße, in diesem Fall zwei. Mit einem Layer hat man Schwierigkeiten gesehen, diese zu predicten. bei einem kleinem Layer war es sogar wahrscheinlich, dass er nur einen output richtig predicten kann.
+
+Mit zwei Layern waren die Auswertungen feingranularer, allerdings mit kleinen Layern immer noch ungenau.
