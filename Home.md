@@ -22,7 +22,6 @@ In einem vordefinierten "Feld" gibt es eine Anzahl an Sensoren. Das Neuronale Ne
 ## Zu analysierende Szenarien:
 
 * *Festerdimensionaler Raum:*
-  * Netz-Architektur
   * Aktivierungsfunktion
   * Loss-Funktion
   * Einfluss der Anzahl der Testdaten
