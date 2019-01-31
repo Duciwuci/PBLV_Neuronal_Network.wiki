@@ -21,3 +21,5 @@ Auch die y-prediction ist relativ ungenau.
 Loss Funktion:
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/1-32/Screen%20Shot%202019-01-31%20at%2009.47.35.png)
 Diese Auswertung ist auf den ersten Blick besser, allerdings erkennt man auch hier, dass die losses hier in den ersten Epochen konstant sind. Bei einer Größe von 32 auf einem Layer braucht das Neuronale Netz länger zum lernen.
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/1-32/Screen%20Shot%202019-01-31%20at%2009.48.06.png)
+Am Beispiel von y sind die predictions am Test durch den schwierigen Lernprozess schlecht bis falsch.
