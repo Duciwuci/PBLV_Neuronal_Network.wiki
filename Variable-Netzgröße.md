@@ -47,3 +47,12 @@ Die losses konvergieren hier gegen 0, durch welche man nun eine gute Evaluierung
 Die Predictions sind deutlich näher am Erwartungswert.
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-64/Screen%20Shot%202019-01-31%20at%2009.54.59.png)
 Die Randpunkte können besser geschätzt werden.
+
+
+### 2 Layers & 500 Neurons
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-500/Screen%20Shot%202019-01-31%20at%2009.56.56.png)
+Die Loss Funktion ist hier deutlich besser dargestellt, denn die Ebene der Darstellung ist auf einem deutlich kleinerem Bereich. Bedeutet in diesem Fall, dass das Netz hier deutlich schneller gelernt hat. Auf Laufzeit der Epochen konvergiert auch dieser gegen 0.
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-500/Screen%20Shot%202019-01-31%20at%2009.56.40.png)
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-500/Screen%20Shot%202019-01-31%20at%2009.56.45.png)
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-500/Screen%20Shot%202019-01-31%20at%2009.56.49.png)
+Die Predictions sind nahezu genau mit einer gewissen Varianz geschätzt.
