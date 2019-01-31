@@ -28,3 +28,6 @@ Bei quadratischem Anstieg an Sensoren:
   
 Es ist zu beobachten, dass der Lerneffekt bei linearem Anstieg an Sensoren im Bezug auf die Epochenzahl deutlich effektiver ist als bei einer fixen Sensorzahl. Desweiteren wird die Lerngenauigkeit verbessert.  
 Bei quadratischem Anstieg an Sensoren lässt sich der Abstandswert schon so genau erlernen, dass alle weiteren Epochen keinen deutlichen Mehrwehrt erbringen.
+
+**Fazit:**  
+*Je mehr Sensoren verfügbar sind, desto weniger Epochen werden benötigt um eine bestimmte Genauigkeit zu erzielen*
