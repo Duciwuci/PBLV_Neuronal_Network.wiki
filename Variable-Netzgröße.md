@@ -56,3 +56,13 @@ Die Loss Funktion ist hier deutlich besser dargestellt, denn die Ebene der Darst
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-500/Screen%20Shot%202019-01-31%20at%2009.56.45.png)
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-500/Screen%20Shot%202019-01-31%20at%2009.56.49.png)
 Die Predictions sind nahezu genau mit einer gewissen Varianz geschätzt.
+
+### Vergleich zu 3 Layers
+Zum kurzen Anschneiden ein Vergleich der Lossfunktionen zwischen den vorherigen Beispielen, von 3 Layers & 128 Neurons und 3 Layers & 500 Neurons:
+3 Layers & 128 Neurons
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/3-128.png)
+3 Layers & 500 Neurons
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/3-500.png)
+
+### Fazit
+... hier sollte vielleicht was rein.
