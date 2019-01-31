@@ -34,11 +34,8 @@ Loss: 0.0010932756057
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Analyse_Testdata_xy.JPG)
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Analyse_Testdata_scatter.JPG)
 
-Zur Verdeutlichung der Abweichungen der Werte an den Extremen, können diese auch mit "Mengen" abgebildet werden.
+Zur Verdeutlichung der Abweichungen der Werte an den Extremen, können diese auch mit "Mengen" abgebildet werden.  
+Hierfür wird die Menge an Testdaten extrem erhöht
 
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Screen%20Shot%202019-01-30%20at%2014.48.34.png)
-
-Die Äquivalenz der Trainings- und Testdaten (Auswertungen in reLU):
-![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Screen%20Shot%202019-01-30%20at%2014.49.10.png)
-![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Screen%20Shot%202019-01-30%20at%2014.49.17.png)
 
