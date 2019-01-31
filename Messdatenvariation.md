@@ -32,7 +32,7 @@ Bei quadratischem Anstieg an Sensoren lässt sich der Abstandswert schon so gena
 
 **Erhöhung der Epochen**  
 Das folgende Beispiel zeigt bei linearem Anstieg an Sensoren den Effekt der Erhöhung der Epochenzahl.  
-![image)(https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensorsVariable_dimVariable_epochsDouble.JPG)  
+![image](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensorsVariable_dimVariable_epochsDouble.JPG)  
 Es ist zu sehen, dass kein deutlich verbesserter Effekt erzielt wird. lediglich bei einer hohen Anzahl an Dimensionen erhöht sich vermehrt die Genauigkeit.
 
 **Fazit:**  
