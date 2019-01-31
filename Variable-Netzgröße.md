@@ -36,3 +36,9 @@ Hier erkennt man einen besseren Lernprozess des Neuronalen Netzes.
 Die Predictions sind nicht mehr so verstreut, allerdings sind sie auch nicht deutlich besser.
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-32/Screen%20Shot%202019-01-31%20at%2010.02.06.png)
 Auch die Punkteverteilung im insgesamten mangelt es an der Prediction der Punkte an den Rändern.
+
+
+### 2 Layers & 64 Neurons
+Erhöht man die Zahl der Layergrößen weiter, erkennt man nun eine klassische Lernkurve.
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-64/Screen%20Shot%202019-01-31%20at%2009.55.28.png)
+Die losses konvergieren hier gegen 0, durch welche man nun eine gute Evaluierung erwarten kann.
