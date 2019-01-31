@@ -28,7 +28,7 @@ In einem vordefinierten "Feld" gibt es eine Anzahl an Sensoren. Das Neuronale Ne
 * *Variable Netzgrößen*
   * Anzahl Layer
   * Größe pro Layer
-* *n-dimensionaler Raum*
+* *Messdatenvariation*
   * Anzahl Dimensionen
   * Anzahl Sensoren
 * *Corner Cases*
