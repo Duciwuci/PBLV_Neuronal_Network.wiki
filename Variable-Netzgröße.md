@@ -4,3 +4,5 @@
 * Qualitätsanalyse der Netze
 * Veranschaulichung der Graphen
 * Einschätzung der Cases
+
+## Analyse
