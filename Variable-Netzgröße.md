@@ -42,3 +42,8 @@ Auch die Punkteverteilung im insgesamten mangelt es an der Prediction der Punkte
 Erhöht man die Zahl der Layergrößen weiter, erkennt man nun eine klassische Lernkurve.
 ![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-64/Screen%20Shot%202019-01-31%20at%2009.55.28.png)
 Die losses konvergieren hier gegen 0, durch welche man nun eine gute Evaluierung erwarten kann.
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-64/Screen%20Shot%202019-01-31%20at%2009.55.03.png)
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-64/Screen%20Shot%202019-01-31%20at%2009.55.07.png)
+Die Predictions sind deutlich näher am Erwartungswert.
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/2-64/Screen%20Shot%202019-01-31%20at%2009.54.59.png)
+Die Randpunkte können besser geschätzt werden.
