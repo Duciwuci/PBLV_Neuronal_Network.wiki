@@ -9,4 +9,4 @@
 
 Mit einem kleinem Netz von einem Hidden Layer der Größe 8 bekommt man sehr einseitig gute Auswertungen.
 Loss Funktion:
-!(https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/1-8/Screen%20Shot%202019-01-31%20at%2009.45.16.png)
+![](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Layer%20size%20variable/1-8/Screen%20Shot%202019-01-31%20at%2009.45.16.png)
