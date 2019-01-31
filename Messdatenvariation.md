@@ -15,5 +15,10 @@ Ein erste Analyse ergibt folgendes Ergebnis:
 
 ![image](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensors5_dimVariable.JPG)  
 Es ist zu beobachten, dass die erste Epoche den größen Lerneffekt hat. Danach ist nur eine sehr geringe Verbesserung in der Schätzgenauigkeit zu erkennen. Die erhöhte Ungenauigkeit am Anfang, welche proportional zur Anzahl an Dimensionen größer ist, lässt sich dadurch erklären, dass es pro Dimension mehr mögliche Schnittpunkte gibt und dadurch die Lerngenauigkeit verschlechtert wird.  
-Der größte Unterschied allerdings ist, dass  sich die Ungenauigkeit bei fester Sensorzahl und steigender Dimension um einen nahezu gleichmäßigen Offset erhöht.
+Der größte Unterschied allerdings ist, dass  sich die Ungenauigkeit bei fester Sensorzahl und steigender Dimension um einen nahezu gleichmäßigen Offset erhöht.  
+  
+Wird die Anzahl der Sensoren jeweils auf die gleiche Anzahl an Dimensionen erhöht, so lässt sich folgendes Ergebnis beobachten:  
+![image](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensorsVariable_dimVariable.JPG)  
+
+
 
