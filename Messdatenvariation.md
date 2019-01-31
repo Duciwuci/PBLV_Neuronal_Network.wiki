@@ -36,5 +36,9 @@ Das folgende Beispiel zeigt bei linearem Anstieg an Sensoren den Effekt der Erh�
 Es ist zu sehen, dass kein deutlich verbesserter Effekt erzielt wird. lediglich bei einer hohen Anzahl an Dimensionen erhöht sich vermehrt die Genauigkeit.
 
 **Fazit:**  
-*Je mehr Sensoren verfügbar sind, desto weniger Epochen werden benötigt um eine bestimmte Genauigkeit zu erzielen.  
-Jedoch sollte die Anzahl der Sensoren mindestens in etwa der der Dimensionen entsprechen, da die Lerngenauigkeit sonst  stark darunter leidet*
+*Die Kostenfunktion besitzt die Form einer Hyperbel.  
+Durch die Erhöhung der Anzahl der Sensoren werden  weniger Epochen benötigt um eine bestimmte Genauigkeit zu erzielen.
+Der Abstand der Hyperbel zum Nullpunkt wird dadurch verringert.  
+  
+Die Anzahl der Sensoren mindestens in etwa der der Dimensionen entsprechen, da die Lerngenauigkeit sonst  stark darunter leidet.  
+Die Epochenzahl hat aufgrund der Form der Hyperbel wenig Effekt.*
