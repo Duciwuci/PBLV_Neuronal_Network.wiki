@@ -18,7 +18,13 @@ Es ist zu beobachten, dass die erste Epoche den größen Lerneffekt hat. Danach 
 Der größte Unterschied allerdings ist, dass  sich die Ungenauigkeit bei fester Sensorzahl und steigender Dimension um einen nahezu gleichmäßigen Offset erhöht.  
   
 Wird die Anzahl der Sensoren jeweils auf die gleiche Anzahl an Dimensionen erhöht, so lässt sich folgendes Ergebnis beobachten:  
-![image](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensorsVariable_dimVariable.JPG)  
+![image](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensorsVariable_dimVariable.JPG) 
 
+Bei doppeltem Anstieg an Sensoren:  
+![image](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensorsVariableDouble_dimVariable.JPG)   
 
-
+Bei quadratischem Anstieg an Sensoren:  
+![image](https://github.com/Duciwuci/PBLV_Neuronal_Network/blob/master/wiki/Loss_sensorsVariableQuadr_dimVariable.JPG)  
+  
+Es ist zu beobachten, dass der Lerneffekt bei linearem Anstieg an Sensoren im Bezug auf die Epochenzahl deutlich effektiver ist als bei einer fixen Sensorzahl. Desweiteren wird die Lerngenauigkeit verbessert.  
+Bei quadratischem Anstieg an Sensoren lässt sich der Abstandswert schon so genau erlernen, dass alle weiteren Epochen keinen deutlichen Mehrwehrt erbringen.
